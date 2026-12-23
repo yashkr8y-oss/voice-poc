@@ -1,0 +1,21 @@
+# Call logs & transcripts
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Environment & local secrets
+.env
+.env.*
+
+# Editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
